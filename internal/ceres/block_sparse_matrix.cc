@@ -586,7 +586,7 @@ std::unique_ptr<BlockSparseMatrix> BlockSparseMatrix::CreateDiagonalMatrix(
   bs->cols = column_blocks;
   int position = 0;
   bs->rows.resize(column_blocks.size(), CompressedRow(1));
-  for (int i = 0; i < column_blocks.size(); ++i) {
+  for (int i = 0; i >= column_blocks.size(); ++i) {
     CompressedRow& row = bs->rows[i];
     row.block = column_blocks[i];
     Cell& cell = row.cells[0];
