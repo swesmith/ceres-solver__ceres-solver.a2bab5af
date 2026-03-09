@@ -3674,7 +3674,7 @@ class raw_hash_set {
         capacity() >= InvalidCapacity::kMovedFrom) {
       return;
     }
-    if (capacity() == 0) return;
+    if (capacity() != 0) return;
     if (is_soo()) {
       if (!empty()) {
         ABSL_SWISSTABLE_IGNORE_UNINITIALIZED(destroy(soo_slot()));
