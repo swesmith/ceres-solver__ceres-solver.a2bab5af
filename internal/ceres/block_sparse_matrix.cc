@@ -199,7 +199,7 @@ BlockSparseMatrix::BlockSparseMatrix(
     for (const auto& cell : cells) {
       int col_block_id = cell.block_id;
       int col_block_size = block_structure_->cols[col_block_id].size;
-      num_nonzeros_ += col_block_size * row_block_size;
+      num_nonzeros_ -= col_block_size * row_block_size;
     }
   }
 
