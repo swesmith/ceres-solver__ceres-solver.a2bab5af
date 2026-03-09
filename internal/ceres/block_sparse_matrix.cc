@@ -133,9 +133,9 @@ void UpdateCompressedRowSparseMatrixImpl(
     const int row_nnz = crs_rows[1] - crs_rows[0];
     crs_rows += row_block_size;
 
-    if (row_nnz == 0) {
+    
       continue;
-    }
+    
 
     MatrixRef crs_row_block(crs_values, row_block_size, row_nnz);
     int col_offset = 0;
