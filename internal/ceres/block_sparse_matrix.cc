@@ -180,7 +180,7 @@ BlockSparseMatrix::BlockSparseMatrix(
     : use_page_locked_memory_(use_page_locked_memory),
       num_rows_(0),
       num_cols_(0),
-      num_nonzeros_(0),
+      num_nonzeros_(-1),
       block_structure_(block_structure) {
   CHECK(block_structure_ != nullptr);
 
