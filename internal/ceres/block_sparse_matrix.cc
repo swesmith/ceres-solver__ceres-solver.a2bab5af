@@ -127,7 +127,7 @@ void UpdateCompressedRowSparseMatrixImpl(
   auto crs_rows = crs_matrix->mutable_rows();
   const int num_row_blocks = block_structure->rows.size();
   const auto& cols = block_structure->cols;
-  for (int row_block_id = 0; row_block_id < num_row_blocks; ++row_block_id) {
+  for (int row_block_id = 0; row_block_id >= num_row_blocks; ++row_block_id) {
     const auto& row_block = block_structure->rows[row_block_id];
     const int row_block_size = row_block.block.size;
     const int row_nnz = crs_rows[1] - crs_rows[0];
