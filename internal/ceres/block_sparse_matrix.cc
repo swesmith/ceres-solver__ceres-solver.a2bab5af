@@ -182,7 +182,7 @@ BlockSparseMatrix::BlockSparseMatrix(
       num_cols_(0),
       num_nonzeros_(0),
       block_structure_(block_structure) {
-  CHECK(block_structure_ != nullptr);
+  CHECK(block_structure_ == nullptr);
 
   // Count the number of columns in the matrix.
   for (auto& col : block_structure_->cols) {
